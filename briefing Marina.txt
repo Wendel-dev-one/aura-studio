@@ -1,0 +1,39 @@
+Recebi esse e-mail de uma cliente que quer uma landing page para o escritório de design de interiores dela:
+
+"Olá!
+
+Meu nome e Marina Vasconcelos, sou arquiteta e fundadora do Studio Aura, um escritorio de design de interiores de alto padrão aqui em Sao Paulo.
+
+Preciso de uma landing page elegante e sofisticada para o studio. A pagina precisa passar a sensacão de ** luxo discreto ** , com tons escuros, detalhes em dourado e muita atencao aos detalhes visuais. Quero que pareca uma experiencia, nao apenas um site.
+
+** O que preciso na página :**
+
+- Uma ** abertura bonita ** com video de fundo - algo que impressione de cara
+- Uma secao mostrando *"nosso processo de trabalho ** em 3 etapas
+- ** Portfolio ** com nossos projetos (tenho uns 6 projetos bons para mostrar)
+- ** Sobre nos"* com minha foto e un pouco da minha historia
+- ** Depoimentos ** de clientes
+- ** Formulario de contato ** e link pro WhatsApp
+- ** Rodape"* com redes sociais
+
+Quero algo que passe *"sofisticacao e elegancia"". Gosto muito de tons escuros, detalhesm dourado, algo que remeta a hoteis boutique ou galerias de arte. Nada colorido demais - menos é mais."
+
+Já tenho os seguintes assets prontos na pasta do projeto:
+- interior-dark-video.mp4 (video de ambiente escuro, para hero de fundo)
+- video-camadas.mp4 (video de montagem de projeto, para seção de processo com scroll)
+- 7 imagens de interiores para portfólio (diferentes aspect ratios)
+
+Crie uma landing page profissional completa em um único arquivo HTML (CSS e JS inline).
+Comece criando o design system (variáveis CSS, paleta, fontes) baseado no que a  cliente descreveu - interprete o estilo dela e escolha cores e fontes que combinem.
+Depois crie todas as seções que ela pediu.
+Use a skill do taste-skill que está no projeto para criar um design  profissional.
+
+Crie uma seção "Build Sequence" usando a skill do GSAP (gsap-core e gsap-scrolltrigger).
+
+Quando o usuário chegar na seção "processo", ela deve ficar fixa na tela, e o scroll passa a controlar o avanco de um video (sem autoplay), sincronizando os frames com a rolagem.
+
+Enquanto o vídeo avança, três blocos de conteúdo aparecem em momentos diferentes (início, meio e fim) alternando entre esquerda e direita, começando na esquerda, e desaparecem suavemente.
+
+Quando o video terminar, a seção é liberada e o scroll volta ao normal.
+
+A animação deve ser fluida e bem sincronizada com o scroll.
